@@ -1,6 +1,6 @@
 These components have their own logic and can work separately.
 
-## List
+### List
 - [Popup](#Popup)
 - [Localization](#Localization)
 
