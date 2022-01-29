@@ -1,11 +1,5 @@
-These components have their own logic and can work separately.
+Components that have their own logic and can work separately.
 
 ### List
-- [Popup](#Popup)
-- [Localization](#Localization)
-
-# Popup
-Popup Desc
-
-# Localization
-Localization Desc
+- [Popup](https://github.com/FrameMuse/react-template/tree/main/src/modules/popup)
+- [Localization](https://github.com/FrameMuse/react-template/tree/main/src/modules/localization)
