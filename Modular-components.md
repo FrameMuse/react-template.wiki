@@ -5,8 +5,8 @@ These components have their own logic and can work separately.
 - [Popup](#Popup)
 - [Localization](#Localization)
 
-## Popup
+# Popup
 Popup Desc
 
-## Localization
+# Localization
 Localization Desc
